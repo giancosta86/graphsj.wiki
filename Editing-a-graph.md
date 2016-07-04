@@ -10,7 +10,7 @@ Generally speaking, at **design time** (that is, when the algorithm is *not* run
 
 * When one or more vertexes are selected, **left-click and drag any of them** to *move the entire selection*
 
-* Hold SHIFT and **left-click** to *add/remove vertexes/links* to the current selection
+* Hold CTRL and **left-click** to *add/remove vertexes/links* to the current selection
 
 * **Right-click on a link** to *create an internal link handle*
 
@@ -22,7 +22,7 @@ Generally speaking, at **design time** (that is, when the algorithm is *not* run
 
 * **Press DEL** to *remove the selected vertexes and links*
 
-* Hold CTRL and drag the mouse to *move the canvas* (pan)
+* Hold SHIFT and drag the mouse to *move the canvas* (pan)
 
 * Use the mouse WHEEL to *zoom in/zoom out*
 
