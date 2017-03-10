@@ -1,29 +1,36 @@
-Generally speaking, at **design time** (that is, when the algorithm is *not* running):
+## Introduction
 
-* **Left-click in the empty space** to *create a new vertex*
+Generally speaking, *a graph can only be edited at* **design time** (that is, when the underlying algorithm is *not* running).
 
-* **Left-click on a vertex or link** to *select it*. To ease link selection, *links become faded* when the mouse cursor hovers over them
+This article describes *default graph editing actions*; however, please, keep in mind that scenarios can introduce variations on the default behavior described in this document - for example, by preventing specific actions, by overriding the default actions or even by introducing new features; consequently, always check the documentation dedicated to your current graph scenario.
 
-* Select a single vertex, then **right-click on another vertex** to *create a link*
 
-* **Left-click in the empty space and drag the mouse** to *define a selection rectangle*, that will select any vertex or link within its boundaries
+## Common actions
 
-* When one or more vertexes are selected, **left-click and drag any of them** to *move the entire selection*
+* **To create a new vertex**: *left-click* in the *empty space*
 
-* Hold CTRL and **left-click** to *add/remove vertexes/links* to the current selection
+* **To create a new link**: *left-click on the source vertex* (it must be the only item selected), then *right-click on the target vertex*
 
-* **Right-click on a link** to *create an internal link handle*
+* **To select a vertex or link**: *left-click on it*. To ease link selection, *links become semi-transparent* when the mouse cursor is over them
 
-* **Left-click on an internal link handle** and **drag it** to *move it*, or **right-click on it** to *delete it*
+* **To define a selection rectangle**: *left-click in the empty space* and *drag the mouse*. The selection rectangle will select *any vertex or link within its boundaries*
 
-* When a single vertex or link is selected, **double click on it** to *edit its properties*
+* **To move the current selection**: *left-click and drag any of the selected vertexes*. One can't move links alone, of course
 
-* **Left-click and drag a link label** to *move it*; in this case, whenever you hover the mouse cursor over either that label or its related link, a segment joining them will appear
+* **To add/remove vertexes/links to the current selection**: *hold CTRL* and *left-click on the visual object in question* 
 
-* **Press DEL** to *remove the selected vertexes and links*
+* **To create an internal link handle**: *right-click on a link*. An internal link handle is actually *a joining point* within a link, enabling you to define *a multi-segment link*
 
-* Hold SHIFT and drag the mouse to *move the canvas* (pan)
+* **To move an internal link handle**: *left-click on it* and *drag it*
 
-* Use the mouse WHEEL to *zoom in/zoom out*
+* **To delete an internal link handle**: *right-click on it*
 
-Please, keep in mind that scenarios can prevent one or more actions, especially when the algorithm runs.
+* **To edit the properties of a single vertex/link**: *double-click on it* when it is selected
+
+* **To move a link label**: *left-click on it* and *drag it*. Whenever you hover the mouse cursor over either that label or its related link, a segment joining them will appear
+
+* **To delete the selected vertexes/links**: *press DEL on the keyboard*
+
+* **To move the canvas (pan)**: *hold SHIFT* and *drag the mouse*
+
+* **To zoom in/zoom out**: *use the mouse WHEEL*
