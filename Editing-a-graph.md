@@ -15,6 +15,8 @@ This article describes *default graph editing actions*; however, please, keep in
 
 * **To define a selection rectangle**: *left-click in the empty space* and *drag the mouse*. The selection rectangle will select *any vertex or link within its boundaries*
 
+* **To clear the selection**: *right-click in the empty space*
+
 * **To move the current selection**: *left-click and drag any of the selected vertexes*. One can't move links alone, of course
 
 * **To add/remove vertexes/links to the current selection**: *hold CTRL* and *left-click on the visual object in question* 
